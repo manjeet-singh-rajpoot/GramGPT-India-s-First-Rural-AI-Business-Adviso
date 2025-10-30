@@ -1,0 +1,105 @@
+.advice-page {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+}
+
+/* Hero Section */
+.advice-hero {
+  padding: 5rem 1rem;
+  text-align: center;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+}
+
+.advice-title {
+  font-size: 2.5rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.advice-subtitle {
+  font-size: 1.125rem;
+  opacity: 0.9;
+  margin-bottom: 2rem;
+}
+
+.advice-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .advice-buttons {
+    flex-direction: row;
+  }
+}
+
+/* Advice Grid */
+.advice-section {
+  padding: 4rem 1rem;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.advice-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .advice-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .advice-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Advice Details */
+.advice-details {
+  background-color: var(--muted);
+  padding: 4rem 1rem;
+}
+
+.advice-list {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.advice-list li {
+  margin-bottom: 0.75rem;
+  color: var(--foreground);
+}
+
+/* Chat Preview */
+.chat-preview {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Footer */
+.advice-footer {
+  background-color: var(--foreground);
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.875rem;
+}

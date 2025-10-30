@@ -1,0 +1,50 @@
+.chat-bubble {
+  max-width: 70%;
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.chat-bubble.user {
+  background-color: #E0F7FA;
+  color: var(--foreground);
+  text-align: right;
+  margin-left: auto;
+  border-bottom-right-radius: 0.25rem;
+}
+
+.chat-bubble.ai {
+  background-color: #FEF3C7;
+  color: var(--foreground);
+  text-align: left;
+  border-left: 4px solid var(--secondary);
+  border-bottom-left-radius: 0.25rem;
+}
+
+.ai-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--secondary);
+  margin-bottom: 0.25rem;
+}
+
+.chat-text {
+  margin: 0;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
